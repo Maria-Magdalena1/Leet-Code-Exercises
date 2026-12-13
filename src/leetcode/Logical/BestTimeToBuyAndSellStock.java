@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 public class BestTimeToBuyAndSellStock {
     public int maxProfit(int[] prices) {

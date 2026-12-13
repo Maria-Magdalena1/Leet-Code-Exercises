@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 import java.util.ArrayList;
 import java.util.List;

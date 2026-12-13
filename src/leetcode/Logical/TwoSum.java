@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 import java.util.HashMap;
 import java.util.Map;

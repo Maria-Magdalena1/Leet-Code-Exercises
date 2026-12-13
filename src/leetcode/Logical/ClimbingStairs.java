@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 public class ClimbingStairs {
     public int climbStairs(int n) {

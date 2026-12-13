@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 public class RemoveDuplicatesFromSortedArray {
     public int removeDuplicates(int[] nums) {

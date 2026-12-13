@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 public class FindTheIndexOfFirstOccurrenceInAString {
     public int strStr(String haystack, String needle) {

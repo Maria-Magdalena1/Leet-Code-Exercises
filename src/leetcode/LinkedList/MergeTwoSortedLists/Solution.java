@@ -1,4 +1,4 @@
-package leetcode.MergeTwoSortedLists;
+package leetcode.LinkedList.MergeTwoSortedLists;
 
 public class Solution {
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {

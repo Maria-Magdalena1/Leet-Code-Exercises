@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 public class MinCostClimbingStairs {
     public int minCostClimbingStairs(int[] cost) {

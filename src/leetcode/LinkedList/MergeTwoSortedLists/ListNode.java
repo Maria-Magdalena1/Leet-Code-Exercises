@@ -1,6 +1,7 @@
-package leetcode.RemoveDuplicatesFromSortedList;
+package leetcode.LinkedList.MergeTwoSortedLists;
 
 public class ListNode {
+
     int val;
     ListNode next;
 

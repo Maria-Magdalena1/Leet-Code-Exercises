@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 public class RemoveElement {
     public int removeElement(int[] nums,int val) {

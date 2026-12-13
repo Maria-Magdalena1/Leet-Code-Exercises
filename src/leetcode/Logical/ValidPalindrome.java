@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 public class ValidPalindrome {
     public boolean isPalindrome(String s) {

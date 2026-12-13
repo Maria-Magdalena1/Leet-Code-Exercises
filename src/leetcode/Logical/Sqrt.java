@@ -1,4 +1,4 @@
-package leetcode;
+package leetcode.Logical;
 
 public class Sqrt {
     public int mySqrt(int x) {

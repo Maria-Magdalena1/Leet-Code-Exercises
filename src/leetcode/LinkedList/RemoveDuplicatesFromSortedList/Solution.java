@@ -1,4 +1,4 @@
-package leetcode.RemoveDuplicatesFromSortedList;
+package leetcode.LinkedList.RemoveDuplicatesFromSortedList;
 
 public class Solution {
     public ListNode deleteDuplicates(ListNode head) {
